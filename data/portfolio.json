@@ -2,8 +2,7 @@
   "home": {
     "name": "Thanush T S",
     "headline": "Software Engineer",
-    "tagline": "Designing robust backend systems, building modern web applications, and exploring the frontiers of artificial intelligence.",
-    "roles": ["Full-Stack Developer", "Software Engineer", "AI/ML Enthusiast", "CS Student"],
+    "tagline": "Computer Science student exploring backend APIs, full-stack web, and machine learning.",
     "ctaButtons": [
       { "label": "Explore Projects", "href": "#/projects" },
       { "label": "Contact Me", "href": "#/contact" }
@@ -15,10 +14,10 @@
     ]
   },
   "about": {
-    "summary": "I am a Computer Science student at BMS Institute of Technology and Management with a deep passion for building scalable software. I specialize in full-stack web development, backend engineering, and have a strong foundation in Data Structures and Algorithms.",
+    "summary": "I study Computer Science at BMS Institute of Technology and Management.",
     "highlights": [
-      "Full Stack Development",
-      "System Architecture",
+      "Backend APIs",
+      "Full-stack web",
       "Machine Learning"
     ]
   },
@@ -32,18 +31,16 @@
   "projects": [
     {
       "id": "project-1",
-      "title": "Scalable E-Commerce API",
-      "description": "High-throughput backend architecture built with Spring Boot, Docker, and PostgreSQL handling distributed transactions.",
+      "title": "E-Commerce API",
+      "description": "An e-commerce API project using Spring Boot and PostgreSQL, with Docker for packaging. It explores the server-side structure behind an online store.",
       "techStack": ["Java", "Spring Boot", "PostgreSQL", "Docker"],
-      "githubUrl": "https://github.com/Thanush-t-s",
       "demoUrl": ""
     },
     {
       "id": "project-2",
-      "title": "AI Image Recognition System",
-      "description": "Deep learning model built with PyTorch and TensorFlow for high-accuracy computer vision and image classification.",
+      "title": "Image Classification",
+      "description": "A Python image-classification project using PyTorch, TensorFlow, and NumPy. It maps an input image to a predicted category.",
       "techStack": ["Python", "PyTorch", "TensorFlow", "NumPy"],
-      "githubUrl": "https://github.com/Thanush-t-s",
       "demoUrl": ""
     }
   ],
